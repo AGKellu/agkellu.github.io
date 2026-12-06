@@ -1,4 +1,4 @@
 layout: page
-title: "about"
+title: about
 permalink: /about
 Why is this not working 

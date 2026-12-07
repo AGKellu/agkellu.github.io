@@ -1,0 +1,34 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>About Me</h1>
+    <p>I am <span id ="age"></span> years old.</p>
+    
+</body>
+</html>
+<script>
+  function updateBirthdayNumber() {
+    const birthYear = 2005;
+    const birthMonth = 7; // 1 = January, 12 = December
+    const birthDay = 6;
+
+    const today = new Date();
+    let age = today.getFullYear() - birthYear;
+
+    const currentMonth = today.getMonth() + 1;
+    const currentDay = today.getDate();
+
+    // Subtract a year if the birthday hasn't happened yet this year
+    if (currentMonth < birthMonth || (currentMonth === birthMonth && currentDay < birthDay)) {
+      age--;
+    }
+
+    document.getElementById("age").textContent = age;
+  }
+
+  updateBirthdayNumber();
+</script>
